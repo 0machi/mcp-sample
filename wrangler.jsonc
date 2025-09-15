@@ -1,0 +1,15 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "movie-mcp",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-09-13",
+	"compatibility_flags": ["nodejs_compat"],
+	"d1_databases": [
+		{
+			"binding": "MOVIE_DB",
+			"database_name": "movie-mcp",
+			"database_id": "a7d24bcd-ea81-4754-b3c0-cd463ad60776",
+			"migrations_dir": "./drizzle"
+		}
+	]
+}

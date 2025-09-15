@@ -1,0 +1,60 @@
+{
+	"version": "6",
+	"dialect": "sqlite",
+	"id": "83a3c4da-6ed7-408b-b9a1-f949dddcb1bd",
+	"prevId": "00000000-0000-0000-0000-000000000000",
+	"tables": {
+		"movie": {
+			"name": "movie",
+			"columns": {
+				"movie_id": {
+					"name": "movie_id",
+					"type": "integer",
+					"primaryKey": true,
+					"notNull": true,
+					"autoincrement": false
+				},
+				"title": {
+					"name": "title",
+					"type": "text",
+					"primaryKey": false,
+					"notNull": true,
+					"autoincrement": false
+				},
+				"production_year": {
+					"name": "production_year",
+					"type": "integer",
+					"primaryKey": false,
+					"notNull": true,
+					"autoincrement": false
+				}
+			},
+			"indexes": {
+				"idx_movie_title": {
+					"name": "idx_movie_title",
+					"columns": ["title"],
+					"isUnique": false
+				},
+				"idx_movie_production_year": {
+					"name": "idx_movie_production_year",
+					"columns": ["production_year"],
+					"isUnique": false
+				}
+			},
+			"foreignKeys": {},
+			"compositePrimaryKeys": {},
+			"uniqueConstraints": {},
+			"checkConstraints": {}
+		}
+	},
+	"views": {},
+	"enums": {},
+	"_meta": {
+		"schemas": {},
+		"tables": {},
+		"columns": {}
+	},
+	"internal": {
+		"indexes": {}
+	}
+}
