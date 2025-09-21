@@ -4,7 +4,7 @@
 # 環境構築
 ## D1
 ```bash
-bun run install
+bun install
 bun run d1:local:migrate
 bun run d1:local:seed
 bun run d1:local:studio
